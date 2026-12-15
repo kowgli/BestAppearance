@@ -12,9 +12,12 @@ The utility enables Windows visual effects such as:
 - Window, menu, combo-box, tooltip, and taskbar animations
 - Menu, selection, and tooltip fade effects
 - Smooth scrolling
-- Mouse-pointer shadows
+- Mouse-pointer and window shadows
 - Desktop composition-related UI effects
 - Font smoothing and ClearType
+- Peek, saved taskbar thumbnail previews, and thumbnails instead of icons
+- Translucent selection rectangle and drop shadows for desktop icon labels
+- Transparency effects and desktop background images (clears Ease of Access "Remove background images")
 
 It also sets the Performance Options selection to **Adjust for best appearance** and broadcasts the settings change so Windows and running applications can respond immediately.
 
